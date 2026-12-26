@@ -1,0 +1,9 @@
+# Data (large; download it from the source linked in the README)
+*.csv
+DSE_Data.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
